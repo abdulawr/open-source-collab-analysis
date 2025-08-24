@@ -1,0 +1,382 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2025-05-21">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <nodes>
+      <node id="charris" label="charris" />
+      <node id="jorenham" label="jorenham" />
+      <node id="dependabot[bot]" label="dependabot[bot]" />
+      <node id="mayeut" label="mayeut" />
+      <node id="lysnikolaou" label="lysnikolaou" />
+      <node id="mattip" label="mattip" />
+      <node id="eendebakpt" label="eendebakpt" />
+      <node id="ngoldbaum" label="ngoldbaum" />
+      <node id="rtimpe" label="rtimpe" />
+      <node id="lvllvl" label="lvllvl" />
+      <node id="jakevdp" label="jakevdp" />
+      <node id="MaanasArora" label="MaanasArora" />
+      <node id="mtsokol" label="mtsokol" />
+      <node id="agriyakhetarpal" label="agriyakhetarpal" />
+      <node id="adrinjalali" label="adrinjalali" />
+      <node id="Uvi-12" label="Uvi-12" />
+      <node id="seberg" label="seberg" />
+      <node id="star1327p" label="star1327p" />
+      <node id="ArvidJB" label="ArvidJB" />
+      <node id="melissawm" label="melissawm" />
+      <node id="imba-tjd" label="imba-tjd" />
+      <node id="DWesl" label="DWesl" />
+      <node id="mhvk" label="mhvk" />
+      <node id="mdhaber" label="mdhaber" />
+      <node id="hmaarrfk" label="hmaarrfk" />
+      <node id="r-devulap" label="r-devulap" />
+      <node id="Mousius" label="Mousius" />
+      <node id="abhishek-iitmadras" label="abhishek-iitmadras" />
+      <node id="rgommers" label="rgommers" />
+      <node id="WarrenWeckesser" label="WarrenWeckesser" />
+      <node id="ixgbe" label="ixgbe" />
+      <node id="peytondmurray" label="peytondmurray" />
+      <node id="rkern" label="rkern" />
+      <node id="tgrohens" label="tgrohens" />
+      <node id="MarcoGorelli" label="MarcoGorelli" />
+      <node id="partev" label="partev" />
+      <node id="hexane360" label="hexane360" />
+      <node id="WAAutoMaton" label="WAAutoMaton" />
+      <node id="xor2k" label="xor2k" />
+      <node id="baskargopinath" label="baskargopinath" />
+      <node id="wheeleha" label="wheeleha" />
+      <node id="carlosgmartin" label="carlosgmartin" />
+      <node id="tylerjereddy" label="tylerjereddy" />
+      <node id="andyfaff" label="andyfaff" />
+      <node id="dhomeier" label="dhomeier" />
+      <node id="l09rin" label="l09rin" />
+      <node id="krmpotic" label="krmpotic" />
+      <node id="wenh06" label="wenh06" />
+      <node id="Andrej730" label="Andrej730" />
+      <node id="ntrrgc" label="ntrrgc" />
+      <node id="FFY00" label="FFY00" />
+      <node id="invalid-email-address" label="invalid-email-address" />
+      <node id="haampie" label="haampie" />
+      <node id="Musharraffaijaz" label="Musharraffaijaz" />
+      <node id="sterrettm2" label="sterrettm2" />
+      <node id="yakovdan" label="yakovdan" />
+      <node id="xen0n" label="xen0n" />
+      <node id="hauntsaninja" label="hauntsaninja" />
+      <node id="arachnist" label="arachnist" />
+      <node id="Alfred-Gitchcock" label="Alfred-Gitchcock" />
+      <node id="seiko2plus" label="seiko2plus" />
+      <node id="guan404ming" label="guan404ming" />
+      <node id="Sunidhi-Gaonkar1" label="Sunidhi-Gaonkar1" />
+      <node id="danielhrisca" label="danielhrisca" />
+      <node id="Mugundanmcw" label="Mugundanmcw" />
+      <node id="f380cedric" label="f380cedric" />
+      <node id="ixgbe00" label="ixgbe00" />
+      <node id="jan-wassenberg" label="jan-wassenberg" />
+      <node id="rossbar" label="rossbar" />
+      <node id="transparentsemimoltensand" label="transparentsemimoltensand" />
+      <node id="adlythebaud" label="adlythebaud" />
+      <node id="amotzop" label="amotzop" />
+      <node id="matthew-brett" label="matthew-brett" />
+      <node id="Tontonio3" label="Tontonio3" />
+      <node id="wjandrea" label="wjandrea" />
+      <node id="speco29" label="speco29" />
+      <node id="HaoZeke" label="HaoZeke" />
+      <node id="certik" label="certik" />
+      <node id="IndifferentArea" label="IndifferentArea" />
+      <node id="that-ar-guy" label="that-ar-guy" />
+      <node id="miccoli" label="miccoli" />
+      <node id="ErnstPeng" label="ErnstPeng" />
+      <node id="rajaeinet" label="rajaeinet" />
+      <node id="simonaltrogge" label="simonaltrogge" />
+      <node id="InessaPawson" label="InessaPawson" />
+      <node id="ev-br" label="ev-br" />
+      <node id="StanFromIreland" label="StanFromIreland" />
+      <node id="DimitriPapadopoulos" label="DimitriPapadopoulos" />
+      <node id="tacaswell" label="tacaswell" />
+      <node id="hfloveday12" label="hfloveday12" />
+      <node id="setbit123" label="setbit123" />
+      <node id="pitrou" label="pitrou" />
+      <node id="EarlMilktea" label="EarlMilktea" />
+      <node id="Msa360" label="Msa360" />
+      <node id="PTUsumit" label="PTUsumit" />
+      <node id="neutrinoceros" label="neutrinoceros" />
+      <node id="colesbury" label="colesbury" />
+      <node id="CNClareChen" label="CNClareChen" />
+      <node id="snitish" label="snitish" />
+      <node id="lucascolley" label="lucascolley" />
+      <node id="Dane-Reimers" label="Dane-Reimers" />
+      <node id="RaghuSpaceRajan" label="RaghuSpaceRajan" />
+      <node id="nullSoup" label="nullSoup" />
+      <node id="stefanv" label="stefanv" />
+      <node id="jakirkham" label="jakirkham" />
+    </nodes>
+    <edges>
+      <edge source="charris" target="jorenham" id="0" />
+      <edge source="charris" target="eendebakpt" id="1" />
+      <edge source="charris" target="rtimpe" id="2" />
+      <edge source="charris" target="agriyakhetarpal" id="3" />
+      <edge source="charris" target="ixgbe" id="4" />
+      <edge source="charris" target="rkern" id="5" />
+      <edge source="charris" target="tgrohens" id="6" />
+      <edge source="charris" target="MarcoGorelli" id="7" />
+      <edge source="charris" target="hexane360" id="8" />
+      <edge source="charris" target="WAAutoMaton" id="9" />
+      <edge source="charris" target="baskargopinath" id="10" />
+      <edge source="charris" target="lvllvl" id="11" />
+      <edge source="charris" target="mayeut" id="12" />
+      <edge source="charris" target="andyfaff" id="13" />
+      <edge source="charris" target="adrinjalali" id="14" />
+      <edge source="charris" target="dhomeier" id="15" />
+      <edge source="charris" target="ntrrgc" id="16" />
+      <edge source="charris" target="lysnikolaou" id="17" />
+      <edge source="charris" target="DWesl" id="18" />
+      <edge source="charris" target="seberg" id="19" />
+      <edge source="charris" target="jakevdp" id="20" />
+      <edge source="charris" target="matthew-brett" id="21" />
+      <edge source="charris" target="sterrettm2" id="22" />
+      <edge source="charris" target="star1327p" id="23" />
+      <edge source="charris" target="speco29" id="24" />
+      <edge source="charris" target="ngoldbaum" id="25" />
+      <edge source="charris" target="yakovdan" id="26" />
+      <edge source="charris" target="hauntsaninja" id="27" />
+      <edge source="charris" target="rgommers" id="28" />
+      <edge source="charris" target="DimitriPapadopoulos" id="29" />
+      <edge source="charris" target="setbit123" id="30" />
+      <edge source="charris" target="PTUsumit" id="31" />
+      <edge source="charris" target="lucascolley" id="32" />
+      <edge source="jorenham" target="hexane360" id="33" />
+      <edge source="jorenham" target="Andrej730" id="34" />
+      <edge source="jorenham" target="ntrrgc" id="35" />
+      <edge source="jorenham" target="lysnikolaou" id="36" />
+      <edge source="jorenham" target="guan404ming" id="37" />
+      <edge source="jorenham" target="eendebakpt" id="38" />
+      <edge source="jorenham" target="adlythebaud" id="39" />
+      <edge source="jorenham" target="seberg" id="40" />
+      <edge source="jorenham" target="amotzop" id="41" />
+      <edge source="jorenham" target="simonaltrogge" id="42" />
+      <edge source="jorenham" target="Uvi-12" id="43" />
+      <edge source="jorenham" target="DimitriPapadopoulos" id="44" />
+      <edge source="jorenham" target="mtsokol" id="45" />
+      <edge source="jorenham" target="PTUsumit" id="46" />
+      <edge source="dependabot[bot]" target="mayeut" id="47" />
+      <edge source="dependabot[bot]" target="lysnikolaou" id="48" />
+      <edge source="dependabot[bot]" target="mattip" id="49" />
+      <edge source="mayeut" target="lysnikolaou" id="50" />
+      <edge source="mayeut" target="andyfaff" id="51" />
+      <edge source="mayeut" target="mattip" id="52" />
+      <edge source="lysnikolaou" target="eendebakpt" id="53" />
+      <edge source="lysnikolaou" target="rtimpe" id="54" />
+      <edge source="lysnikolaou" target="agriyakhetarpal" id="55" />
+      <edge source="lysnikolaou" target="imba-tjd" id="56" />
+      <edge source="lysnikolaou" target="DWesl" id="57" />
+      <edge source="lysnikolaou" target="mhvk" id="58" />
+      <edge source="lysnikolaou" target="r-devulap" id="59" />
+      <edge source="lysnikolaou" target="abhishek-iitmadras" id="60" />
+      <edge source="lysnikolaou" target="ixgbe" id="61" />
+      <edge source="lysnikolaou" target="rkern" id="62" />
+      <edge source="lysnikolaou" target="tgrohens" id="63" />
+      <edge source="lysnikolaou" target="hexane360" id="64" />
+      <edge source="lysnikolaou" target="WAAutoMaton" id="65" />
+      <edge source="lysnikolaou" target="xor2k" id="66" />
+      <edge source="lysnikolaou" target="baskargopinath" id="67" />
+      <edge source="lysnikolaou" target="wheeleha" id="68" />
+      <edge source="lysnikolaou" target="carlosgmartin" id="69" />
+      <edge source="lysnikolaou" target="lvllvl" id="70" />
+      <edge source="lysnikolaou" target="tylerjereddy" id="71" />
+      <edge source="lysnikolaou" target="star1327p" id="72" />
+      <edge source="lysnikolaou" target="andyfaff" id="73" />
+      <edge source="lysnikolaou" target="adrinjalali" id="74" />
+      <edge source="lysnikolaou" target="dhomeier" id="75" />
+      <edge source="lysnikolaou" target="l09rin" id="76" />
+      <edge source="lysnikolaou" target="krmpotic" id="77" />
+      <edge source="lysnikolaou" target="Andrej730" id="78" />
+      <edge source="lysnikolaou" target="FFY00" id="79" />
+      <edge source="lysnikolaou" target="invalid-email-address" id="80" />
+      <edge source="lysnikolaou" target="jakevdp" id="81" />
+      <edge source="lysnikolaou" target="haampie" id="82" />
+      <edge source="lysnikolaou" target="Musharraffaijaz" id="83" />
+      <edge source="lysnikolaou" target="sterrettm2" id="84" />
+      <edge source="lysnikolaou" target="wenh06" id="85" />
+      <edge source="lysnikolaou" target="peytondmurray" id="86" />
+      <edge source="lysnikolaou" target="yakovdan" id="87" />
+      <edge source="lysnikolaou" target="Mousius" id="88" />
+      <edge source="lysnikolaou" target="melissawm" id="89" />
+      <edge source="lysnikolaou" target="xen0n" id="90" />
+      <edge source="lysnikolaou" target="ntrrgc" id="91" />
+      <edge source="lysnikolaou" target="Uvi-12" id="92" />
+      <edge source="lysnikolaou" target="MaanasArora" id="93" />
+      <edge source="lysnikolaou" target="mtsokol" id="94" />
+      <edge source="lysnikolaou" target="ngoldbaum" id="95" />
+      <edge source="lysnikolaou" target="seberg" id="96" />
+      <edge source="lysnikolaou" target="ArvidJB" id="97" />
+      <edge source="lysnikolaou" target="mattip" id="98" />
+      <edge source="lysnikolaou" target="rgommers" id="99" />
+      <edge source="lysnikolaou" target="WarrenWeckesser" id="100" />
+      <edge source="lysnikolaou" target="hauntsaninja" id="101" />
+      <edge source="lysnikolaou" target="arachnist" id="102" />
+      <edge source="mattip" target="rtimpe" id="103" />
+      <edge source="mattip" target="agriyakhetarpal" id="104" />
+      <edge source="mattip" target="abhishek-iitmadras" id="105" />
+      <edge source="mattip" target="rkern" id="106" />
+      <edge source="mattip" target="tgrohens" id="107" />
+      <edge source="mattip" target="baskargopinath" id="108" />
+      <edge source="mattip" target="lvllvl" id="109" />
+      <edge source="mattip" target="adrinjalali" id="110" />
+      <edge source="mattip" target="dhomeier" id="111" />
+      <edge source="mattip" target="l09rin" id="112" />
+      <edge source="mattip" target="krmpotic" id="113" />
+      <edge source="mattip" target="wenh06" id="114" />
+      <edge source="mattip" target="adlythebaud" id="115" />
+      <edge source="mattip" target="wjandrea" id="116" />
+      <edge source="mattip" target="that-ar-guy" id="117" />
+      <edge source="mattip" target="rajaeinet" id="118" />
+      <edge source="mattip" target="seberg" id="119" />
+      <edge source="mattip" target="star1327p" id="120" />
+      <edge source="mattip" target="mtsokol" id="121" />
+      <edge source="mattip" target="Uvi-12" id="122" />
+      <edge source="mattip" target="hfloveday12" id="123" />
+      <edge source="mattip" target="ErnstPeng" id="124" />
+      <edge source="mattip" target="snitish" id="125" />
+      <edge source="mattip" target="ngoldbaum" id="126" />
+      <edge source="eendebakpt" target="ngoldbaum" id="127" />
+      <edge source="eendebakpt" target="seberg" id="128" />
+      <edge source="eendebakpt" target="carlosgmartin" id="129" />
+      <edge source="eendebakpt" target="Uvi-12" id="130" />
+      <edge source="ngoldbaum" target="rtimpe" id="131" />
+      <edge source="ngoldbaum" target="agriyakhetarpal" id="132" />
+      <edge source="ngoldbaum" target="seberg" id="133" />
+      <edge source="ngoldbaum" target="r-devulap" id="134" />
+      <edge source="ngoldbaum" target="ixgbe" id="135" />
+      <edge source="ngoldbaum" target="WAAutoMaton" id="136" />
+      <edge source="ngoldbaum" target="adrinjalali" id="137" />
+      <edge source="ngoldbaum" target="peytondmurray" id="138" />
+      <edge source="ngoldbaum" target="baskargopinath" id="139" />
+      <edge source="ngoldbaum" target="danielhrisca" id="140" />
+      <edge source="ngoldbaum" target="mhvk" id="141" />
+      <edge source="ngoldbaum" target="carlosgmartin" id="142" />
+      <edge source="ngoldbaum" target="rgommers" id="143" />
+      <edge source="ngoldbaum" target="abhishek-iitmadras" id="144" />
+      <edge source="ngoldbaum" target="Tontonio3" id="145" />
+      <edge source="ngoldbaum" target="FFY00" id="146" />
+      <edge source="ngoldbaum" target="MaanasArora" id="147" />
+      <edge source="ngoldbaum" target="Mugundanmcw" id="148" />
+      <edge source="ngoldbaum" target="IndifferentArea" id="149" />
+      <edge source="ngoldbaum" target="Mousius" id="150" />
+      <edge source="ngoldbaum" target="ixgbe00" id="151" />
+      <edge source="ngoldbaum" target="pitrou" id="152" />
+      <edge source="ngoldbaum" target="EarlMilktea" id="153" />
+      <edge source="ngoldbaum" target="colesbury" id="154" />
+      <edge source="ngoldbaum" target="stefanv" id="155" />
+      <edge source="ngoldbaum" target="ArvidJB" id="156" />
+      <edge source="rtimpe" target="lvllvl" id="157" />
+      <edge source="rtimpe" target="jakevdp" id="158" />
+      <edge source="rtimpe" target="MaanasArora" id="159" />
+      <edge source="rtimpe" target="mtsokol" id="160" />
+      <edge source="rtimpe" target="agriyakhetarpal" id="161" />
+      <edge source="rtimpe" target="adrinjalali" id="162" />
+      <edge source="rtimpe" target="seberg" id="163" />
+      <edge source="lvllvl" target="jakevdp" id="164" />
+      <edge source="lvllvl" target="mtsokol" id="165" />
+      <edge source="lvllvl" target="MaanasArora" id="166" />
+      <edge source="lvllvl" target="seberg" id="167" />
+      <edge source="jakevdp" target="lucascolley" id="168" />
+      <edge source="MaanasArora" target="mtsokol" id="169" />
+      <edge source="MaanasArora" target="r-devulap" id="170" />
+      <edge source="MaanasArora" target="tylerjereddy" id="171" />
+      <edge source="MaanasArora" target="seberg" id="172" />
+      <edge source="mtsokol" target="mhvk" id="173" />
+      <edge source="mtsokol" target="seberg" id="174" />
+      <edge source="mtsokol" target="rgommers" id="175" />
+      <edge source="agriyakhetarpal" target="Uvi-12" id="176" />
+      <edge source="agriyakhetarpal" target="seberg" id="177" />
+      <edge source="agriyakhetarpal" target="star1327p" id="178" />
+      <edge source="agriyakhetarpal" target="ArvidJB" id="179" />
+      <edge source="agriyakhetarpal" target="melissawm" id="180" />
+      <edge source="agriyakhetarpal" target="imba-tjd" id="181" />
+      <edge source="agriyakhetarpal" target="carlosgmartin" id="182" />
+      <edge source="adrinjalali" target="mhvk" id="183" />
+      <edge source="adrinjalali" target="ixgbe" id="184" />
+      <edge source="adrinjalali" target="peytondmurray" id="185" />
+      <edge source="adrinjalali" target="seberg" id="186" />
+      <edge source="Uvi-12" target="WarrenWeckesser" id="187" />
+      <edge source="Uvi-12" target="StanFromIreland" id="188" />
+      <edge source="Uvi-12" target="seberg" id="189" />
+      <edge source="Uvi-12" target="ev-br" id="190" />
+      <edge source="seberg" target="ixgbe" id="191" />
+      <edge source="seberg" target="peytondmurray" id="192" />
+      <edge source="seberg" target="mhvk" id="193" />
+      <edge source="seberg" target="baskargopinath" id="194" />
+      <edge source="seberg" target="danielhrisca" id="195" />
+      <edge source="seberg" target="dhomeier" id="196" />
+      <edge source="seberg" target="tylerjereddy" id="197" />
+      <edge source="seberg" target="carlosgmartin" id="198" />
+      <edge source="seberg" target="transparentsemimoltensand" id="199" />
+      <edge source="seberg" target="WAAutoMaton" id="200" />
+      <edge source="seberg" target="l09rin" id="201" />
+      <edge source="seberg" target="yakovdan" id="202" />
+      <edge source="seberg" target="IndifferentArea" id="203" />
+      <edge source="seberg" target="miccoli" id="204" />
+      <edge source="seberg" target="WarrenWeckesser" id="205" />
+      <edge source="seberg" target="ev-br" id="206" />
+      <edge source="seberg" target="DimitriPapadopoulos" id="207" />
+      <edge source="seberg" target="tacaswell" id="208" />
+      <edge source="seberg" target="snitish" id="209" />
+      <edge source="seberg" target="Dane-Reimers" id="210" />
+      <edge source="seberg" target="nullSoup" id="211" />
+      <edge source="seberg" target="stefanv" id="212" />
+      <edge source="seberg" target="ArvidJB" id="213" />
+      <edge source="seberg" target="lucascolley" id="214" />
+      <edge source="star1327p" target="melissawm" id="215" />
+      <edge source="star1327p" target="rossbar" id="216" />
+      <edge source="star1327p" target="rgommers" id="217" />
+      <edge source="star1327p" target="InessaPawson" id="218" />
+      <edge source="ArvidJB" target="mhvk" id="219" />
+      <edge source="melissawm" target="Alfred-Gitchcock" id="220" />
+      <edge source="melissawm" target="Musharraffaijaz" id="221" />
+      <edge source="melissawm" target="Msa360" id="222" />
+      <edge source="melissawm" target="StanFromIreland" id="223" />
+      <edge source="DWesl" target="rgommers" id="224" />
+      <edge source="mhvk" target="miccoli" id="225" />
+      <edge source="mhvk" target="neutrinoceros" id="226" />
+      <edge source="mhvk" target="StanFromIreland" id="227" />
+      <edge source="mdhaber" target="hmaarrfk" id="228" />
+      <edge source="r-devulap" target="Mousius" id="229" />
+      <edge source="r-devulap" target="seiko2plus" id="230" />
+      <edge source="r-devulap" target="abhishek-iitmadras" id="231" />
+      <edge source="r-devulap" target="ixgbe" id="232" />
+      <edge source="r-devulap" target="Mugundanmcw" id="233" />
+      <edge source="abhishek-iitmadras" target="rgommers" id="234" />
+      <edge source="rgommers" target="WarrenWeckesser" id="235" />
+      <edge source="rgommers" target="Sunidhi-Gaonkar1" id="236" />
+      <edge source="rgommers" target="f380cedric" id="237" />
+      <edge source="rgommers" target="Mugundanmcw" id="238" />
+      <edge source="rgommers" target="xen0n" id="239" />
+      <edge source="rgommers" target="neutrinoceros" id="240" />
+      <edge source="WarrenWeckesser" target="adlythebaud" id="241" />
+      <edge source="WarrenWeckesser" target="rkern" id="242" />
+      <edge source="ixgbe" target="peytondmurray" id="243" />
+      <edge source="ixgbe" target="ixgbe00" id="244" />
+      <edge source="ixgbe" target="jan-wassenberg" id="245" />
+      <edge source="rkern" target="tgrohens" id="246" />
+      <edge source="rkern" target="adlythebaud" id="247" />
+      <edge source="rkern" target="rajaeinet" id="248" />
+      <edge source="rkern" target="RaghuSpaceRajan" id="249" />
+      <edge source="rkern" target="andyfaff" id="250" />
+      <edge source="MarcoGorelli" target="partev" id="251" />
+      <edge source="tylerjereddy" target="Andrej730" id="252" />
+      <edge source="tylerjereddy" target="snitish" id="253" />
+      <edge source="krmpotic" target="wenh06" id="254" />
+      <edge source="krmpotic" target="rossbar" id="255" />
+      <edge source="Andrej730" target="ntrrgc" id="256" />
+      <edge source="xen0n" target="ErnstPeng" id="257" />
+      <edge source="seiko2plus" target="ErnstPeng" id="258" />
+      <edge source="Mugundanmcw" target="HaoZeke" id="259" />
+      <edge source="Mugundanmcw" target="certik" id="260" />
+      <edge source="Mugundanmcw" target="matthew-brett" id="261" />
+      <edge source="rossbar" target="RaghuSpaceRajan" id="262" />
+      <edge source="ErnstPeng" target="CNClareChen" id="263" />
+      <edge source="lucascolley" target="jakirkham" id="264" />
+    </edges>
+  </graph>
+</gexf>
